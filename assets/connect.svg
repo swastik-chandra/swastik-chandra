@@ -1,57 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 210" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 260" width="1280" height="260" role="img" aria-label="Connect and Footer">
+  <title>Connect — Swastik Chandra</title>
+  <desc>Minimalist Vinland Saga horizon footer and social connection header.</desc>
   <defs>
-    <linearGradient id="connBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050706"/>
-      <stop offset="60%" stop-color="#080A09"/>
-      <stop offset="100%" stop-color="#101912"/>
-    </linearGradient>
-
-    <filter id="connGlow">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
     <style>
-      .font-mono { font-family: ui-monospace, 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace; }
-      .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-    </style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+  @keyframes pulseGlow { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.78; } }
+  @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+  @keyframes drift { 0% { transform: translate(0px, 0px); opacity: 0; } 20% { opacity: 0.75; } 80% { opacity: 0.55; } 100% { transform: translate(18px, -36px); opacity: 0; } }
+  @keyframes scanline { 0% { transform: translateX(-100%); } 100% { transform: translateX(200%); } }
+  @keyframes dashFlow { to { stroke-dashoffset: -48; } }
+  .gp { animation: pulseGlow 4s ease-in-out infinite; }
+  .fy { animation: floatY 6s ease-in-out infinite; }
+  .pt { animation: drift 6.5s linear infinite; }
+  .flow { stroke-dasharray: 6 6; animation: dashFlow 3.5s linear infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+    <linearGradient id="cnBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B0F16"/>
+      <stop offset="100%" stop-color="#080B10"/>
+    </linearGradient>
+    <linearGradient id="cnBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1677FF" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#20C997" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="cnAurora" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1677FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#20C997" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#1677FF" stop-opacity="0"/>
+    </linearGradient>
   </defs>
 
-  <rect width="950" height="210" rx="14" fill="url(#connBg)"/>
-  <rect x="3" y="3" width="944" height="204" rx="12" fill="none" stroke="#00C878" stroke-width="1.2" stroke-opacity="0.6"/>
+  <rect width="1280" height="260" rx="20" fill="url(#cnBg)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="258.5" rx="19.5" fill="none" stroke="url(#cnBorder)" stroke-width="1.5"/>
 
-  <g transform="translate(35, 32)">
-    <rect x="0" y="0" width="12" height="18" fill="#00C878" rx="2" filter="url(#connGlow)"/>
-    <text x="22" y="15" fill="#FFFFFF" font-size="18" font-weight="800" letter-spacing="1.5" class="font-sans">
-      TRANSMISSION CHANNELS // JOIN THE STRAW HAT CREW
-    </text>
-    <text x="610" y="15" fill="#00C878" font-size="11.5" font-weight="700" letter-spacing="1.5" class="font-mono">
-      [ OPEN TO BACKEND ROLES ]
-    </text>
-    <line x1="0" y1="28" x2="880" y2="28" stroke="#00C878" stroke-width="0.8" stroke-opacity="0.3"/>
+  <!-- Subtle Horizon & Longship Silhouette -->
+  <path d="M120 205 Q640 165 1160 205" fill="none" stroke="url(#cnAurora)" stroke-width="2" class="gp"/>
+  <g transform="translate(640, 190)" opacity="0.55">
+    <!-- Minimalist Viking Longship Silhouette -->
+    <path d="M-42 0 Q0 12 42 0 L34 8 Q0 16 -34 8 Z" fill="#1677FF"/>
+    <line x1="0" y1="4" x2="0" y2="-26" stroke="#AAB4C0" stroke-width="1.5"/>
+    <path d="M0 -24 L18 -10 L0 -6 Z" fill="#20C997" opacity="0.8"/>
   </g>
 
-  <!-- Channels List -->
-  <g transform="translate(35, 85)">
-    <!-- Email -->
-    <rect x="0" y="0" width="280" height="95" rx="8" fill="#121713" stroke="#00C878" stroke-width="0.8" stroke-opacity="0.5"/>
-    <text x="20" y="26" fill="#00C878" font-size="11" font-weight="800" letter-spacing="1" class="font-mono">PRIMARY TRANSMISSION</text>
-    <text x="20" y="52" fill="#FFFFFF" font-size="13" font-weight="700" class="font-sans">chandraswayam5@gmail.com</text>
-    <text x="20" y="74" fill="#8B8B95" font-size="10.5" class="font-mono">Response latency &lt; 24h</text>
-
-    <!-- LinkedIn -->
-    <rect x="300" y="0" width="280" height="95" rx="8" fill="#121713" stroke="#00C878" stroke-width="0.8" stroke-opacity="0.5"/>
-    <text x="320" y="26" fill="#00E676" font-size="11" font-weight="800" letter-spacing="1" class="font-mono">PROFESSIONAL NETWORK</text>
-    <text x="320" y="52" fill="#FFFFFF" font-size="13" font-weight="700" class="font-sans">linkedin.com/in/swastik-chandra</text>
-    <text x="320" y="74" fill="#8B8B95" font-size="10.5" class="font-mono">Backend Engineering &amp; Tech Updates</text>
-
-    <!-- GitHub / Location -->
-    <rect x="600" y="0" width="280" height="95" rx="8" fill="#121713" stroke="#00C878" stroke-width="0.8" stroke-opacity="0.5"/>
-    <text x="620" y="26" fill="#39FF14" font-size="11" font-weight="800" letter-spacing="1" class="font-mono">BASE LOCATION &amp; GITHUB</text>
-    <text x="620" y="52" fill="#FFFFFF" font-size="13" font-weight="700" class="font-sans">swastik-chandra // UP, India</text>
-    <text x="620" y="74" fill="#8B8B95" font-size="10.5" class="font-mono">Available for On-site / Remote</text>
-  </g>
+  <text x="640" y="54" text-anchor="middle" fill="#1677FF" font-size="12" font-weight="700" letter-spacing="2.5" class="mono">06 // CONNECT &amp; COLLABORATE</text>
+  <text x="640" y="96" text-anchor="middle" fill="#FFFFFF" font-size="26" font-weight="700">Let's Build Reliable Systems Together</text>
+  <text x="640" y="136" text-anchor="middle" fill="#AAB4C0" font-size="15.5" font-style="italic">"You have no enemies. Keep learning. Keep building."</text>
+  <text x="640" y="232" text-anchor="middle" fill="#929EAC" font-size="11.5" letter-spacing="1.5" class="mono">SWASTIK CHANDRA AGRAHARI  ·  JAVA BACKEND DEVELOPER</text>
 </svg>

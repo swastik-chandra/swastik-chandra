@@ -1,105 +1,140 @@
 <div align="center">
 
-<!-- ⚔️ HERO BANNER: ZORO KING OF HELL / SWASTIK CHANDRA -->
-<img src="./assets/hero.svg" alt="Swastik Chandra — Java Backend Developer &amp; Distributed Systems Engineer" width="100%"/>
+<!-- HERO BANNER -->
+<img src="./assets/hero.svg" alt="Swastik Chandra — Java Backend Developer" width="100%"/>
 
 <br/><br/>
 
-<!-- 🗡️ ANIME HIGHLIGHT: ZORO BATTLE STANCE -->
-<img src="./anime/zoro-hero.gif" alt="Roronoa Zoro Battle Stance" width="280"/>
+<!-- MINIMAL VINLAND SAGA AURORA LOOP -->
+<img src="./assets/anime/thorfinn-banner.gif" alt="Vinland Saga Nordic Aurora" width="420"/>
 
 <br/><br/>
 
-<!-- 📜 DEVELOPER IDENTITY & ACADEMIC FOUNDATION -->
-<img src="./assets/about.svg" alt="Identity Dossier and Three-Sword Philosophy" width="100%"/>
+<!-- ABOUT ME -->
+<img src="./assets/about.svg" alt="About Swastik Chandra Agrahari — Java Backend Developer" width="100%"/>
 
 <br/><br/>
 
-<!-- 🟢 ANIME HIGHLIGHT: ENMA EMERALD ENERGY & KING OF HELL AURA -->
-<img src="./anime/zoro-aura.gif" alt="Zoro Enma King of Hell Emerald Aura" width="280"/>
-
-<br/><br/>
-
-<!-- 🛠️ TECHNOLOGY ARSENAL: VERIFIED STACK -->
-<img src="./assets/tech-stack.svg" alt="Verified Technology Arsenal" width="100%"/>
+<!-- TECHNOLOGY STACK -->
+<img src="./assets/tech-stack.svg" alt="Verified Technology Stack" width="100%"/>
 
 <br/>
 
-<!-- QUICK BADGE PILLS -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Java_17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/REST_APIs-00C878?style=for-the-badge&logo=fastapi&logoColor=080A09" alt="REST APIs"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Java-111821?style=for-the-badge&logo=openjdk&logoColor=1677FF" alt="Java"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-111821?style=for-the-badge&logo=springboot&logoColor=20C997" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-111821?style=for-the-badge&logo=postgresql&logoColor=1677FF" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Redis-111821?style=for-the-badge&logo=redis&logoColor=20C997" alt="Redis"/>
+  <img src="https://img.shields.io/badge/MongoDB-111821?style=for-the-badge&logo=mongodb&logoColor=20C997" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Apache_Kafka-111821?style=for-the-badge&logo=apachekafka&logoColor=1677FF" alt="Apache Kafka"/>
+  <img src="https://img.shields.io/badge/Docker-111821?style=for-the-badge&logo=docker&logoColor=1677FF" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Git-111821?style=for-the-badge&logo=git&logoColor=20C997" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-111821?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-111821?style=for-the-badge&logo=intellijidea&logoColor=1677FF" alt="IntelliJ IDEA"/>
 </p>
 
 <br/>
 
-<!-- 🎯 FEATURED MISSIONS / S-RANK PLATFORMS -->
-<img src="./assets/projects.svg" alt="Featured Missions Dashboard" width="100%"/>
+<!-- FEATURED PROJECTS -->
+<img src="./assets/projects.svg" alt="Featured Backend &amp; Microservice Projects" width="100%"/>
 
 </div>
 
-## ⚔️ S-Rank Backend Deployments
+### Featured Projects
 
 <table>
   <thead>
     <tr>
-      <th>Mission Code</th>
-      <th>Architectural Breakthrough</th>
-      <th>San-Ken Stack</th>
-      <th align="center">System Telemetry</th>
+      <th>Project</th>
+      <th>Category</th>
+      <th>Description</th>
+      <th>Verified Stack</th>
+      <th align="center">Repository</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>
-        <a href="https://github.com/swastik-chandra/Virality-Service">
-          <b>🗡️ Virality-Service</b>
-        </a>
-        <br/>
-        <sub>Scalable Virality Engine &amp; Notification Platform</sub>
+        <a href="https://github.com/swastik-chandra/Virality-Service"><b>Virality-Service</b></a>
+      </td>
+      <td><code>Backend Engineering</code></td>
+      <td>
+        Spring Boot microservice managing posts, comments, and bot interactions with Redis-backed atomic guardrails for thread-safe rate limiting, a virality scoring engine, and a batched notification system.
       </td>
       <td>
-        High-throughput microservice engineering thread-safe rate limiting via <b>Redis atomic operations</b> (<code>INCR</code>, <code>SET NX EX</code>), sustaining <b>200+ concurrent requests</b> with zero race conditions. Real-time scoring updates (&lt;1ms) via <code>INCRBY</code> and CRON batch digests reducing notification overhead by <b>80%</b>.
-      </td>
-      <td>
-        <code>Java</code>
-        <code>Spring Boot</code>
-        <code>Redis</code>
-        <code>PostgreSQL</code>
-        <code>Docker</code>
+        <code>Java 17</code> <code>Spring Boot</code> <code>Redis</code> <code>PostgreSQL</code> <code>Docker</code> <code>Maven</code>
       </td>
       <td align="center">
         <a href="https://github.com/swastik-chandra/Virality-Service">
-          <img src="https://img.shields.io/badge/Repo-00C878?style=flat-square&logo=github&logoColor=080A09" alt="Repo"/>
+          <img src="https://img.shields.io/badge/View_Repo-1677FF?style=flat-square&logo=github&logoColor=FFFFFF" alt="Virality-Service Repository"/>
         </a>
       </td>
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/swastik-chandra/Ai-Fitness-Microservice">
-          <b>🗡️ Ai-Fitness-Microservice</b>
-        </a>
-        <br/>
-        <sub>AI-Powered Fitness Recommendation Microservices</sub>
+        <a href="https://github.com/swastik-chandra/Ai-Fitness-Microservice"><b>Ai-Fitness-Microservice</b></a>
+      </td>
+      <td><code>Microservice Development</code></td>
+      <td>
+        Cloud-native AI fitness platform built with Spring Boot microservices (API Gateway, Auth, User, AI, Activity, Notification, Analytics, Eureka), Apache Kafka, Next.js 15, and multi-database persistence.
       </td>
       <td>
-        Distributed architecture partitioned across <b>4 independent microservices</b> (User Management, Activity Tracking, AI Recommendations, Service Discovery). Employs <b>Eureka Service Discovery</b> to eradicate hardcoded endpoints with strict fault isolation and horizontal scalability.
-      </td>
-      <td>
-        <code>Java</code>
-        <code>Spring Boot</code>
-        <code>Eureka</code>
-        <code>REST APIs</code>
-        <code>Docker</code>
+        <code>Java</code> <code>Spring Boot</code> <code>Kafka</code> <code>PostgreSQL</code> <code>Redis</code> <code>MongoDB</code> <code>Docker</code>
       </td>
       <td align="center">
         <a href="https://github.com/swastik-chandra/Ai-Fitness-Microservice">
-          <img src="https://img.shields.io/badge/Repo-39FF14?style=flat-square&logo=github&logoColor=080A09" alt="Repo"/>
+          <img src="https://img.shields.io/badge/View_Repo-20C997?style=flat-square&logo=github&logoColor=080B10" alt="Ai-Fitness-Microservice Repository"/>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/swastik-chandra/Enterprise-Multi-Tenant-SaaS-POS-Application"><b>Enterprise-Multi-Tenant-SaaS-POS-Application</b></a>
+      </td>
+      <td><code>Backend Engineering</code></td>
+      <td>
+        Enterprise multi-tenant SaaS Point-of-Sale backend built with Java 17, Spring Boot, Spring Data JPA, Spring Security, and Spring Mail.
+      </td>
+      <td>
+        <code>Java 17</code> <code>Spring Boot</code> <code>Spring Security</code> <code>JPA</code> <code>Maven</code>
+      </td>
+      <td align="center">
+        <a href="https://github.com/swastik-chandra/Enterprise-Multi-Tenant-SaaS-POS-Application">
+          <img src="https://img.shields.io/badge/View_Repo-1677FF?style=flat-square&logo=github&logoColor=FFFFFF" alt="Enterprise-Multi-Tenant-SaaS-POS-Application Repository"/>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/swastik-chandra/enterprise-microservices-system"><b>enterprise-microservices-system</b></a>
+      </td>
+      <td><code>Microservice Development</code></td>
+      <td>
+        Scalable microservices architecture built with Spring Boot and Spring Cloud, featuring API Gateway routing, Netflix Eureka service discovery, Config Server, and JWT authentication backed by PostgreSQL.
+      </td>
+      <td>
+        <code>Java 21</code> <code>Spring Boot</code> <code>Spring Cloud</code> <code>Eureka</code> <code>PostgreSQL</code>
+      </td>
+      <td align="center">
+        <a href="https://github.com/swastik-chandra/enterprise-microservices-system">
+          <img src="https://img.shields.io/badge/View_Repo-20C997?style=flat-square&logo=github&logoColor=080B10" alt="enterprise-microservices-system Repository"/>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/swastik-chandra/Assignment"><b>Assignment</b></a>
+      </td>
+      <td><code>Full-Stack / REST API</code></td>
+      <td>
+        Role-Based Task Management API featuring Java 17, Spring Boot, JWT authentication, role-based access control, OpenAPI/Swagger documentation, PostgreSQL/H2, and a React (Vite) frontend.
+      </td>
+      <td>
+        <code>Java 17</code> <code>Spring Boot</code> <code>Spring Security</code> <code>PostgreSQL</code> <code>Gradle</code> <code>Docker</code>
+      </td>
+      <td align="center">
+        <a href="https://github.com/swastik-chandra/Assignment">
+          <img src="https://img.shields.io/badge/View_Repo-1677FF?style=flat-square&logo=github&logoColor=FFFFFF" alt="Assignment Repository"/>
         </a>
       </td>
     </tr>
@@ -108,77 +143,76 @@
 
 <div align="center">
 
-<br/>
-
 <a href="https://github.com/swastik-chandra?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_All_Repositories-080A09?style=for-the-badge&logo=github&logoColor=00C878&labelColor=121713" alt="See All Repositories"/>
+  <img src="https://img.shields.io/badge/Explore_All_Repositories-111821?style=for-the-badge&logo=github&logoColor=20C997" alt="Explore All Repositories"/>
 </a>
 
 <br/><br/>
 
-<!-- 🗡️ ANIME HIGHLIGHT: SANTORYU OUGI THREE SWORDS STYLE -->
-<img src="./anime/zoro-sword.gif" alt="Zoro Santoryu Ougi Three-Sword Style Attack" width="300"/>
+<!-- GITHUB ANALYTICS -->
+<img src="./assets/github-stats.svg" alt="GitHub Telemetry and Analytics" width="100%"/>
 
 <br/><br/>
 
-<!-- 📊 GITHUB SYSTEM TELEMETRY & ANALYTICS -->
-### ⚡ Hunter Telemetry &amp; System Analytics
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=swastik-chandra&show_icons=true&title_color=00c878&text_color=ffffff&icon_color=00c878&bg_color=080a09&border_color=00c878" alt="Swastik Chandra's GitHub Stats" height="175"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swastik-chandra&layout=compact&title_color=00c878&text_color=ffffff&bg_color=080a09&border_color=00c878" alt="Top Languages" height="175"/>
+  <a href="https://github.com/swastik-chandra">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=swastik-chandra&theme=github_dark" alt="Swastik Chandra's GitHub Stats (view profile if service is unavailable)" height="175"/>
+  </a>
+  <a href="https://github.com/swastik-chandra?tab=repositories">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=swastik-chandra&theme=github_dark" alt="Top Languages (view repositories if service is unavailable)" height="175"/>
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=swastik-chandra&theme=dark&background=080A09&border=00C878&stroke=00C878&ring=00C878&fire=FF1744&currStreakNum=00C878&sideNums=FFFFFF&currStreakLabel=00C878" alt="GitHub Streak" width="500"/>
+  <a href="https://github.com/swastik-chandra">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=swastik-chandra&theme=dark&background=080B10&border=111821&stroke=1677FF&ring=1677FF&fire=20C997&currStreakNum=FFFFFF&sideNums=AAB4C0&currStreakLabel=20C997&sideLabels=929EAC&dates=929EAC" alt="GitHub Contribution Streak (view profile if service is unavailable)" width="490"/>
+  </a>
 </p>
 
 <br/>
 
-<!-- 🏙️ 3D CONTRIBUTION METROPOLIS & RADAR -->
-<img src="./assets/contribution.svg" alt="Contribution Village Radar" width="100%"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=swastik-chandra&theme=matrix&color=00c878&line=00c878&point=ffffff&area=true&hide_border=true&bg_color=080a09" alt="Swastik Chandra's Contribution Graph" width="100%"/>
+<!-- CONTRIBUTION VISUALIZATION -->
+<img src="./assets/contribution.svg" alt="Contribution Topology" width="100%"/>
 
 <br/><br/>
 
-<!-- 📡 TRANSMISSION CHANNELS: JOIN THE CREW -->
-<img src="./assets/connect.svg" alt="Transmission Channels" width="100%"/>
+<img src="./profile-3d-contrib/profile-night-view.svg" alt="3D Contribution City" width="100%"/>
 
 <br/>
 
+<a href="https://github.com/swastik-chandra">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=swastik-chandra&theme=github_dark" alt="Swastik Chandra's Contribution Activity Graph" width="100%"/>
+</a>
+
+<br/><br/>
+
+<!-- SOCIAL CONNECTION & FOOTER -->
+<img src="./assets/connect.svg" alt="Connect with Swastik Chandra" width="100%"/>
+
+<br/><br/>
+
 <p align="center">
+  <a href="https://github.com/swastik-chandra">
+    <img src="https://img.shields.io/badge/GitHub-111821?style=for-the-badge&logo=github&logoColor=1677FF" alt="GitHub"/>
+  </a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/swastik-chandra">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-111821?style=for-the-badge&logo=linkedin&logoColor=20C997" alt="LinkedIn"/>
   </a>
   &nbsp;
   <a href="mailto:chandraswayam5@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/swastik-chandra">
-    <img src="https://img.shields.io/badge/GitHub-080A09?style=for-the-badge&logo=github&logoColor=00C878" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/Email-111821?style=for-the-badge&logo=gmail&logoColor=1677FF" alt="Email"/>
   </a>
 </p>
 
 <br/>
 
-<!-- PROFILE VISITOR COUNTER -->
-<img src="https://komarev.com/ghpvc/?username=swastik-chandra&color=00c878&style=for-the-badge&label=HUNTERS+TRACKED" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=swastik-chandra&color=1677FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 <br/><br/>
 
-<!-- ⛩️ CINEMATIC FOOTER: NOTHING HAPPENED -->
-<img src="./anime/zoro-footer.gif" alt="Roronoa Zoro — Nothing happened" width="180"/>
-
-<br/>
-
 <p align="center">
-  <b>“Nothing happened. Just another day of building.”</b>
-  <br/>
-  <sub><i>The World's Greatest Swordsman never looks back. Master the blade, master the backend.</i> ⚔️</sub>
+  <b>"You have no enemies. Keep learning. Keep building."</b>
 </p>
 
 </div>

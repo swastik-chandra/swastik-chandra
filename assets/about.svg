@@ -1,140 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 370" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 350" width="1280" height="350" role="img" aria-label="About Swastik Chandra">
+  <title>About Me — Swastik Chandra Agrahari</title>
+  <desc>Professional introduction and Vinland Saga inspired minimalist illustration.</desc>
   <defs>
-    <linearGradient id="aboutBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050706"/>
-      <stop offset="60%" stop-color="#080A09"/>
-      <stop offset="100%" stop-color="#101912"/>
-    </linearGradient>
-
-    <filter id="aboutGlow">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <pattern id="aboutGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#00C878" stroke-width="0.5" stroke-opacity="0.06"/>
-    </pattern>
-
     <style>
-      .font-mono { font-family: ui-monospace, 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace; }
-      .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-      .border-pulse { animation: bp 3s ease-in-out infinite; }
-      @keyframes bp { 0%, 100% { stroke-opacity: 0.5; } 50% { stroke-opacity: 1; } }
-    </style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+  @keyframes pulseGlow { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.78; } }
+  @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+  @keyframes drift { 0% { transform: translate(0px, 0px); opacity: 0; } 20% { opacity: 0.75; } 80% { opacity: 0.55; } 100% { transform: translate(18px, -36px); opacity: 0; } }
+  @keyframes scanline { 0% { transform: translateX(-100%); } 100% { transform: translateX(200%); } }
+  @keyframes dashFlow { to { stroke-dashoffset: -48; } }
+  .gp { animation: pulseGlow 4s ease-in-out infinite; }
+  .fy { animation: floatY 6s ease-in-out infinite; }
+  .pt { animation: drift 6.5s linear infinite; }
+  .flow { stroke-dasharray: 6 6; animation: dashFlow 3.5s linear infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+    <linearGradient id="abBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B0F16"/>
+      <stop offset="100%" stop-color="#111821"/>
+    </linearGradient>
+    <linearGradient id="abBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1677FF" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#20C997" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="auroraArc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1677FF" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#1677FF" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#20C997" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#20C997" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="abDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.8" fill="#AAB4C0" fill-opacity="0.06"/>
+    </pattern>
   </defs>
 
-  <rect width="950" height="370" rx="14" fill="url(#aboutBg)"/>
-  <rect width="950" height="370" rx="14" fill="url(#aboutGrid)"/>
-  <rect x="3" y="3" width="944" height="364" rx="12" fill="none" stroke="#00C878" stroke-width="1.2" class="border-pulse"/>
+  <rect width="1280" height="350" rx="20" fill="url(#abBg)"/>
+  <rect width="1280" height="350" rx="20" fill="url(#abDots)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="348.5" rx="19.5" fill="none" stroke="url(#abBorder)" stroke-width="1.5"/>
 
-  <!-- Section Header -->
-  <g transform="translate(30, 32)">
-    <rect x="0" y="0" width="12" height="18" fill="#00C878" rx="2" filter="url(#aboutGlow)"/>
-    <text x="22" y="15" fill="#FFFFFF" font-size="18" font-weight="800" letter-spacing="1.5" class="font-sans">
-      IDENTITY // BACKEND ENGINEERING DOSSIER
-    </text>
-    <text x="470" y="15" fill="#00C878" font-size="12" font-weight="700" letter-spacing="2" class="font-mono">
-      [ HUNTER STATUS: RECRUITER READY ]
-    </text>
-    <line x1="0" y1="28" x2="890" y2="28" stroke="#00C878" stroke-width="0.8" stroke-opacity="0.3"/>
-  </g>
-
-  <!-- Left Column: Biography & Background -->
-  <g transform="translate(30, 85)">
-    <!-- Bio Card -->
-    <rect x="0" y="0" width="530" height="255" rx="10" fill="#121713" stroke="#00C878" stroke-width="0.8" stroke-opacity="0.4"/>
-    
-    <g transform="translate(20, 26)">
-      <text x="0" y="0" fill="#00C878" font-size="12" font-weight="800" letter-spacing="1.5" class="font-mono">PROFILE SUMMARY</text>
-      
-      <text x="0" y="24" fill="#E6EDF3" font-size="13" font-weight="400" line-height="1.6" class="font-sans">
-        Backend Engineering student with hands-on experience designing and
-      </text>
-      <text x="0" y="44" fill="#E6EDF3" font-size="13" font-weight="400" class="font-sans">
-        scaling <tspan fill="#00C878" font-weight="700">Java Spring Boot</tspan> microservices, REST APIs, and <tspan fill="#39FF14" font-weight="700">Redis-powered</tspan>
-      </text>
-      <text x="0" y="64" fill="#E6EDF3" font-size="13" font-weight="400" class="font-sans">
-        distributed architectures. Proven ability in concurrent systems, database
-      </text>
-      <text x="0" y="84" fill="#E6EDF3" font-size="13" font-weight="400" class="font-sans">
-        design, caching layers, and fault-tolerant microservice communication.
-      </text>
-
-      <!-- Education Block -->
-      <g transform="translate(0, 115)">
-        <rect x="0" y="-8" width="490" height="58" rx="6" fill="#080A09" stroke="#8B8B95" stroke-width="0.5" stroke-opacity="0.3"/>
-        <text x="14" y="12" fill="#8B8B95" font-size="10" font-weight="700" letter-spacing="1" class="font-mono">ACADEMIC FOUNDATION</text>
-        <text x="14" y="30" fill="#FFFFFF" font-size="12.5" font-weight="700" class="font-sans">
-          B.Tech in Computer Science &amp; Engineering <tspan fill="#00C878" font-size="11.5">(2023 – 2027)</tspan>
-        </text>
-        <text x="14" y="44" fill="#8B8B95" font-size="11" class="font-sans">
-          Uma Nath Singh Institute of Engineering and Technology (VBSPU, Jaunpur)
-        </text>
-      </g>
-
-      <!-- Metrics Row -->
-      <g transform="translate(0, 192)">
-        <g transform="translate(0, 0)">
-          <text x="0" y="0" fill="#00C878" font-size="18" font-weight="900" class="font-mono">200+</text>
-          <text x="0" y="14" fill="#8B8B95" font-size="9.5" font-weight="600" class="font-mono">CONCURRENT REQS</text>
-        </g>
-        <g transform="translate(130, 0)">
-          <text x="0" y="0" fill="#39FF14" font-size="18" font-weight="900" class="font-mono">&lt; 1ms</text>
-          <text x="0" y="14" fill="#8B8B95" font-size="9.5" font-weight="600" class="font-mono">VIRALITY SCORING</text>
-        </g>
-        <g transform="translate(260, 0)">
-          <text x="0" y="0" fill="#00E676" font-size="18" font-weight="900" class="font-mono">80%</text>
-          <text x="0" y="14" fill="#8B8B95" font-size="9.5" font-weight="600" class="font-mono">NOTIFICATION CUT</text>
-        </g>
-        <g transform="translate(380, 0)">
-          <text x="0" y="0" fill="#FF1744" font-size="18" font-weight="900" class="font-mono">100%</text>
-          <text x="0" y="14" fill="#8B8B95" font-size="9.5" font-weight="600" class="font-mono">SPAM DEFENSE</text>
-        </g>
-      </g>
+  <!-- Left Visual Panel: Vinland Saga Storytelling (Warrior Daggers -> Peaceful Horizon) -->
+  <g transform="translate(36, 36)">
+    <rect x="0" y="0" width="330" height="278" rx="14" fill="#080B10" stroke="#1E293B" stroke-width="1.2"/>
+    <!-- Aurora Sky -->
+    <path d="M24 95 Q110 38 185 78 T306 58" fill="none" stroke="url(#auroraArc)" stroke-width="14" opacity="0.45" class="gp"/>
+    <path d="M24 110 Q120 55 200 88 T306 72" fill="none" stroke="url(#auroraArc)" stroke-width="3" opacity="0.85"/>
+    <!-- Stars -->
+    <circle cx="64" cy="42" r="1.2" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="132" cy="30" r="1" fill="#20C997" opacity="0.8"/>
+    <circle cx="240" cy="38" r="1.3" fill="#1677FF" opacity="0.8"/>
+    <circle cx="284" cy="64" r="1" fill="#FFFFFF" opacity="0.6"/>
+    <!-- Fjord Mountains -->
+    <path d="M0 195 L65 142 L120 172 L195 124 L268 166 L330 138 L330 220 L0 220 Z" fill="#111821"/>
+    <path d="M0 205 L95 168 L170 192 L245 156 L330 185 L330 225 L0 225 Z" fill="#16202C"/>
+    <!-- Calm Horizon Water -->
+    <rect x="0" y="218" width="330" height="60" rx="0" fill="#080B10" opacity="0.85"/>
+    <line x1="20" y1="220" x2="310" y2="220" stroke="#20C997" stroke-width="1" stroke-opacity="0.4"/>
+    <!-- Twin Daggers Resting in Peace (Minimalist Silhouette) -->
+    <g transform="translate(165, 198)" class="fy">
+      <line x1="-22" y1="18" x2="10" y2="-22" stroke="#AAB4C0" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="-26" y1="10" x2="-14" y2="20" stroke="#1677FF" stroke-width="2" stroke-linecap="round"/>
+      <line x1="22" y1="18" x2="-10" y2="-22" stroke="#AAB4C0" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="14" y1="20" x2="26" y2="10" stroke="#20C997" stroke-width="2" stroke-linecap="round"/>
     </g>
+    <text x="165" y="256" text-anchor="middle" fill="#929EAC" font-size="11" letter-spacing="1.6" class="mono">DISCIPLINE  ·  RESILIENCE  ·  CRAFT</text>
   </g>
 
-  <!-- Right Column: Zoro Three Swords Philosophy -->
-  <g transform="translate(580, 85)">
-    <rect x="0" y="0" width="340" height="255" rx="10" fill="#121713" stroke="#00C878" stroke-width="0.8" stroke-opacity="0.4"/>
-    
-    <g transform="translate(20, 24)">
-      <text x="0" y="0" fill="#FFFFFF" font-size="12" font-weight="800" letter-spacing="1.5" class="font-mono">
-        SANTORYU // BACKEND CREED
-      </text>
+  <!-- Right Content: About Me -->
+  <g transform="translate(404, 48)">
+    <text x="0" y="0" fill="#1677FF" font-size="12" font-weight="700" letter-spacing="2.5" class="mono">01 // ABOUT ME</text>
+    <text x="0" y="38" fill="#FFFFFF" font-size="28" font-weight="700">Engineering Reliable Backend Systems</text>
 
-      <!-- Sword 1 -->
-      <g transform="translate(0, 22)">
-        <rect x="0" y="0" width="300" height="56" rx="6" fill="#080A09" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.3"/>
-        <circle cx="16" cy="18" r="4" fill="#FFFFFF"/>
-        <text x="28" y="21" fill="#FFFFFF" font-size="11.5" font-weight="700" class="font-mono">WADO ICHIMONJI // PRINCIPLES</text>
-        <text x="14" y="42" fill="#8B8B95" font-size="11" class="font-sans">
-          Clean Code, OOP, Thread-safety &amp; DSA mastery
-        </text>
-      </g>
+    <text x="0" y="82" fill="#AAB4C0" font-size="15.5">
+      I'm <tspan fill="#FFFFFF" font-weight="600">Swastik Chandra Agrahari</tspan>, a <tspan fill="#20C997" font-weight="600">Java Backend Developer</tspan> focused on designing
+    </text>
+    <text x="0" y="108" fill="#AAB4C0" font-size="15.5">
+      clean, maintainable, and resilient server-side architectures. My work centers on the
+    </text>
+    <text x="0" y="134" fill="#AAB4C0" font-size="15.5">
+      <tspan fill="#FFFFFF">Java ecosystem</tspan>, <tspan fill="#FFFFFF">Spring Boot</tspan>, <tspan fill="#FFFFFF">REST API development</tspan>, <tspan fill="#FFFFFF">PostgreSQL</tspan>, and <tspan fill="#FFFFFF">Docker</tspan>.
+    </text>
+    <text x="0" y="172" fill="#929EAC" font-size="14.5">
+      I actively sharpen my problem-solving through Data Structures &amp; Algorithms and
+    </text>
+    <text x="0" y="196" fill="#929EAC" font-size="14.5">
+      software architecture patterns—building systems that are simple, dependable, and fast.
+    </text>
 
-      <!-- Sword 2 -->
-      <g transform="translate(0, 88)">
-        <rect x="0" y="0" width="300" height="56" rx="6" fill="#080A09" stroke="#FF1744" stroke-width="0.8" stroke-opacity="0.4"/>
-        <circle cx="16" cy="18" r="4" fill="#FF1744"/>
-        <text x="28" y="21" fill="#FF1744" font-size="11.5" font-weight="700" class="font-mono">SANDAI KITETSU // SPEED</text>
-        <text x="14" y="42" fill="#8B8B95" font-size="11" class="font-sans">
-          Sub-ms Redis atomic ops (INCR, SET NX EX)
-        </text>
-      </g>
+    <!-- Focus Pillars -->
+    <g transform="translate(0, 224)">
+      <rect x="0" y="0" width="256" height="44" rx="10" fill="#080B10" stroke="#1E293B"/>
+      <circle cx="20" cy="22" r="4" fill="#1677FF"/>
+      <text x="34" y="26" fill="#FFFFFF" font-size="13" font-weight="600" class="mono">Spring Boot &amp; Microservices</text>
 
-      <!-- Sword 3 -->
-      <g transform="translate(0, 154)">
-        <rect x="0" y="0" width="300" height="56" rx="6" fill="#080A09" stroke="#00C878" stroke-width="0.8" stroke-opacity="0.6"/>
-        <circle cx="16" cy="18" r="4" fill="#00C878" filter="url(#aboutGlow)"/>
-        <text x="28" y="21" fill="#00C878" font-size="11.5" font-weight="700" class="font-mono">ENMA // KING OF HELL SCALE</text>
-        <text x="14" y="42" fill="#8B8B95" font-size="11" class="font-sans">
-          Fault isolation, microservices &amp; horizontal scale
-        </text>
-      </g>
+      <rect x="272" y="0" width="268" height="44" rx="10" fill="#080B10" stroke="#1E293B"/>
+      <circle cx="292" cy="22" r="4" fill="#20C997"/>
+      <text x="306" y="26" fill="#FFFFFF" font-size="13" font-weight="600" class="mono">PostgreSQL, Redis &amp; Docker</text>
+
+      <rect x="556" y="0" width="268" height="44" rx="10" fill="#080B10" stroke="#1E293B"/>
+      <circle cx="576" cy="22" r="4" fill="#1677FF"/>
+      <text x="590" y="26" fill="#FFFFFF" font-size="13" font-weight="600" class="mono">DSA &amp; System Architecture</text>
     </g>
   </g>
 </svg>

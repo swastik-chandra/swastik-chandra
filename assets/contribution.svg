@@ -1,49 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 160" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 120" width="1280" height="120" role="img" aria-label="Contribution Visualization Header">
+  <title>Contribution Visualization — Swastik Chandra</title>
   <defs>
-    <linearGradient id="contribBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050706"/>
-      <stop offset="50%" stop-color="#080A09"/>
-      <stop offset="100%" stop-color="#0E1611"/>
-    </linearGradient>
-
-    <filter id="contribGlow">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
     <style>
-      .font-mono { font-family: ui-monospace, 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace; }
-      .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
-      @keyframes pulseRadar { 0% { opacity: 0.3; } 50% { opacity: 0.9; } 100% { opacity: 0.3; } }
-      .radar-line { animation: pulseRadar 3s ease-in-out infinite; }
-    </style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+  @keyframes pulseGlow { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.78; } }
+  @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+  @keyframes drift { 0% { transform: translate(0px, 0px); opacity: 0; } 20% { opacity: 0.75; } 80% { opacity: 0.55; } 100% { transform: translate(18px, -36px); opacity: 0; } }
+  @keyframes scanline { 0% { transform: translateX(-100%); } 100% { transform: translateX(200%); } }
+  @keyframes dashFlow { to { stroke-dashoffset: -48; } }
+  .gp { animation: pulseGlow 4s ease-in-out infinite; }
+  .fy { animation: floatY 6s ease-in-out infinite; }
+  .pt { animation: drift 6.5s linear infinite; }
+  .flow { stroke-dasharray: 6 6; animation: dashFlow 3.5s linear infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+    <linearGradient id="ctBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B0F16"/>
+      <stop offset="50%" stop-color="#111821"/>
+      <stop offset="100%" stop-color="#0B0F16"/>
+    </linearGradient>
+    <linearGradient id="ctBorder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#20C997" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#1677FF" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#20C997" stop-opacity="0.6"/>
+    </linearGradient>
   </defs>
-
-  <rect width="950" height="160" rx="14" fill="url(#contribBg)"/>
-  <rect x="3" y="3" width="944" height="154" rx="12" fill="none" stroke="#00C878" stroke-width="1.2" stroke-opacity="0.6"/>
-
-  <g transform="translate(35, 35)">
-    <rect x="0" y="0" width="12" height="18" fill="#00C878" rx="2" filter="url(#contribGlow)"/>
-    <text x="22" y="15" fill="#FFFFFF" font-size="18" font-weight="800" letter-spacing="1.5" class="font-sans">
-      CONTRIBUTION VILLAGE // THE GRAND LINE COMMIT RADAR
-    </text>
-    <text x="0" y="44" fill="#8B8B95" font-size="13" class="font-sans">
-      Every commit builds another fortress in the backend metropolis — tracked continuously with automated synchronization.
-    </text>
-  </g>
-
-  <!-- Live Pulse Stats Indicator -->
-  <g transform="translate(35, 110)">
-    <circle cx="6" cy="6" r="4" fill="#00C878" filter="url(#contribGlow)"/>
-    <circle cx="6" cy="6" r="8" fill="none" stroke="#00C878" stroke-width="1" opacity="0.4"/>
-    <text x="24" y="10" fill="#00C878" font-size="11.5" font-weight="700" letter-spacing="1.5" class="font-mono">
-      COMMIT PROTOCOL: DAILY DISCIPLINE // SUB-MILLISECOND LATENCY TARGET
-    </text>
-    <text x="750" y="10" fill="#39FF14" font-size="11" font-weight="700" class="font-mono">
-      [ SYNC: 100% ONLINE ]
-    </text>
-  </g>
+  <rect width="1280" height="120" rx="18" fill="url(#ctBg)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="118.5" rx="17.5" fill="none" stroke="url(#ctBorder)" stroke-width="1.5"/>
+  <circle cx="48" cy="60" r="6" fill="#1677FF" class="gp"/>
+  <text x="72" y="48" fill="#20C997" font-size="12" font-weight="700" letter-spacing="2.5" class="mono">05 // CONTRIBUTION TOPOLOGY</text>
+  <text x="72" y="80" fill="#FFFFFF" font-size="24" font-weight="700">3D Contribution City &amp; Activity Stream</text>
+  <text x="1236" y="65" text-anchor="end" fill="#929EAC" font-size="12.5" class="mono">Auto-updated daily via GitHub Actions</text>
 </svg>
